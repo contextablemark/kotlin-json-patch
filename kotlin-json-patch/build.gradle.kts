@@ -36,6 +36,12 @@ kotlin {
     }
 
     sourceSets {
+        all {
+            languageSettings {
+                languageVersion = "1.9"
+                apiVersion = "1.9"
+            }
+        }
         commonMain.dependencies {
             //put your multiplatform dependencies here
             implementation(libs.kotlinx.serialization.json)
